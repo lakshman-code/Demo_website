@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { Suspense, lazy, useEffect } from 'react';
 import { AnimatePresence, motion, MotionConfig } from 'framer-motion';
 import Navbar from './components/Navbar';
@@ -77,7 +77,7 @@ function AnimatedRoutes() {
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <HashRouter>
         <Preloader />
         <ScrollToTop />
         <ErrorBoundary>
@@ -87,7 +87,7 @@ export default function App() {
             <Footer />
           </div>
         </ErrorBoundary>
-      </BrowserRouter>
+      </HashRouter>
     </MotionConfig>
   );
 }

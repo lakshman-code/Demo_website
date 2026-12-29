@@ -46,7 +46,7 @@ export default function Preloader() {
             className="rounded-2xl bg-white px-6 py-4 shadow-xl"
           >
             <img
-              src="/logo.png"
+              src={`${import.meta.env.BASE_URL}logo.png`}
               alt="Dakshesh Agrosciences"
               className="h-16 w-auto object-contain sm:h-20"
             />

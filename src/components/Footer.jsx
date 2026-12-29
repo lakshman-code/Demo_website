@@ -16,7 +16,7 @@ export default function Footer() {
           <div className="lg:col-span-1">
             <Link to="/" className="inline-block mb-4 rounded-xl bg-white px-3 py-2 shadow-sm">
               <img
-                src="/logo.png"
+                src={`${import.meta.env.BASE_URL}logo.png`}
                 alt={COMPANY_INFO.name}
                 className="h-12 w-auto object-contain"
               />

@@ -51,7 +51,7 @@ export default function Navbar() {
               }`}
             >
               <img
-                src="/logo.png"
+                src={`${import.meta.env.BASE_URL}logo.png`}
                 alt={COMPANY_INFO.name}
                 className="h-11 w-auto object-contain sm:h-12 transition-transform group-hover:scale-[1.02]"
               />
