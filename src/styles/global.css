@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+    color: #454545;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-forest px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-forest-dark hover:shadow-md focus:outline-none focus:ring-2 focus:ring-harvest focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border-2 border-forest bg-transparent px-6 py-3 text-sm font-semibold text-forest transition-all duration-200 hover:bg-forest hover:text-white focus:outline-none focus:ring-2 focus:ring-forest focus:ring-offset-2;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-harvest px-6 py-3 text-sm font-semibold text-forest-dark shadow-sm transition-all duration-200 hover:bg-harvest-light hover:shadow-md focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-forest;
+  }
+
+  .btn-outline-white {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border-2 border-white/90 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition-all duration-200 hover:bg-white hover:text-forest focus:outline-none focus:ring-2 focus:ring-white;
+  }
+
+  .section-container {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-eyebrow {
+    @apply mb-2 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-leaf;
+  }
+
+  .section-title {
+    @apply text-3xl font-bold tracking-tight text-forest sm:text-4xl;
+  }
+
+  .input-field {
+    @apply w-full rounded-lg border border-gray-300 bg-white px-4 py-2.5 text-sm text-body placeholder-gray-400 transition-colors focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/20;
+  }
+}
