@@ -32,18 +32,33 @@ export default function About() {
       />
 
       {/* Page Banner */}
-      <section className="bg-forest py-9 sm:py-11 text-white">
-        <div className="section-container">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-harvest">
-            Who We Are
-          </span>
-          <h1 className="mt-1.5 font-heading text-2xl font-bold sm:text-4xl">
+      <section className="flex items-center bg-forest px-[4%] py-12 text-white sm:py-16 lg:min-h-[330px] lg:py-[80px]">
+        <div className="mx-auto w-full max-w-7xl text-left">
+          <motion.span
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.4 }}
+            className="inline-block text-xs font-semibold uppercase tracking-[0.18em] text-harvest"
+          >
+            WHO WE ARE
+          </motion.span>
+          <motion.h1
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.08, ease: 'easeOut' }}
+            className="mt-3 font-heading text-[34px] font-bold leading-[1.15] tracking-tight sm:text-[40px] lg:text-[clamp(36px,4vw,64px)]"
+          >
             About Dakshesh Agrosciences
-          </h1>
-          <p className="mt-2 max-w-2xl text-sm text-white/85 sm:text-base">
+          </motion.h1>
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="mt-4 max-w-[750px] text-[15px] leading-relaxed text-white/85 sm:text-[17px] lg:text-[19px]"
+          >
             Science in Farming. Excellence in Harvest. Connecting Tamil Nadu&apos;s agricultural
             strength with global markets.
-          </p>
+          </motion.p>
         </div>
       </section>
 
